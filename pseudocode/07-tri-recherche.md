@@ -46,3 +46,26 @@ DEBUT
     RETOURNER -1
 FIN
 ```
+
+## EXERCICE 3 - triBulles(tableau)
+
+VARIABLES
+tableau: TABLEAU d'ENTIERS
+i: ENTIER
+j: ENTIER
+temp: ENTIER
+
+```
+DEBUT
+    temp <- 0
+    POUR i <- 0 à longueur de tableau - 1
+        POUR j <- 0 à longueur de tableau - i - 2
+            SI tableau[j] > tableau[j+1] ALORS
+                temp <- tableau[j]
+                tableau[j] <- tableau[j+1]
+                tableau[j+1] <- temp
+            FIN_SI
+        FIN POUR
+    FIN POUR
+FIN
+```
