@@ -67,5 +67,6 @@ DEBUT
             FIN_SI
         FIN POUR
     FIN POUR
+    RETOURNER tableau
 FIN
 ```
