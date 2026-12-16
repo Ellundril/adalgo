@@ -76,7 +76,24 @@ describe("triBulles", () => {
 });
 
 describe("rechercheNative", () => {
-  it.todo("à compléter");
+  it("renvoie l'indice de la valeur trouvée si la valeur est présente", () => {
+    const tableau = [3, 7, 2, 9];
+    const valeur = 7;
+    const result = rechercheNative(tableau, valeur);
+    expect(result).toBe(1);
+  });
+  it("renvoie -1 si la valeur n'est pas dans le tableau", () => {
+    const tableau = [3, 7, 2, 9];
+    const valeur = 8;
+    const result = rechercheNative(tableau, valeur);
+    expect(result).toBe(-1);
+  });
+  it("renvoie -1 si le tableau est vide", () => {
+    const tableau = [];
+    const valeur = 8;
+    const result = rechercheNative(tableau, valeur);
+    expect(result).toBe(-1);
+  });
 });
 
 describe("triNatif", () => {
