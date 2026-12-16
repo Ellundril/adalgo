@@ -98,26 +98,40 @@ export const rechercheNative = (tableau, valeur) => {
  * [FACULTATIF]
  */
 export const triNatif = (tableau) => {
-  /* à compléter */
+  return tableau.toSorted((a, b) => a - b);
 };
 
 /**
  * [FACULTATIF] Réimplémenter les méthodes natives sans les utiliser.
  */
 export const myIncludes = (tableau, valeur) => {
-  /* à compléter */
+  for (const element of tableau) {
+    if (element === valeur) {
+      return true;
+    }
+  }
+  return false;
 };
 // [FACULTATIF]
 /**
  * [FACULTATIF]
  */
-export const myIndexOf = (tableau, valeur) => {
-  /* à compléter */
-};
+export const myIndexOf = (tableau, valeur) => {}; //même fonction que rechercheLineaire ou rechercheDict
 // [FACULTATIF]
 /**
  * [FACULTATIF]
  */
 export const myStartsWith = (chaine, prefixe) => {
-  /* à compléter */
+  const chaineSplit = chaine.toLowerCase().split("");
+  console.log(chaineSplit);
+  const prefixeSplit = prefixe.toLowerCase().split("");
+  console.log(prefixeSplit);
+  for (let i = 0; i < prefixe.length; i++) {
+    if (prefixeSplit[i] !== chaineSplit[i]) {
+      return false;
+    }
+  }
+  return true;
 };
+
+myStartsWith("bonjour", "bon");
