@@ -116,7 +116,7 @@ export const myIncludes = (tableau, valeur) => {
 /**
  * [FACULTATIF]
  */
-export const myIndexOf = (tableau, valeur) => {}; //même fonction que rechercheLineaire ou rechercheDict
+export const myIndexOf = (tableau, valeur) => {}; //même fonction que rechercheLineaire ou rechercheDict donc je ne l'ai pas refaite
 // [FACULTATIF]
 /**
  * [FACULTATIF]
@@ -133,5 +133,3 @@ export const myStartsWith = (chaine, prefixe) => {
   }
   return true;
 };
-
-myStartsWith("bonjour", "bon");
