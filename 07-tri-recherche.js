@@ -69,15 +69,29 @@ export const triBulles = (tableau) => {
  * @param {number} taille
  */
 export const comparerTemps = (taille) => {
-  // à compléter
+  let tab = [];
+  for (let i = 0; i < taille; i++) {
+    tab.push(Math.floor(Math.random() * 100));
+  }
+  tab.sort((a, b) => a - b);
+  console.time("lineaire");
+  rechercheLineaire(tab);
+  console.timeEnd("lineaire");
+  console.time("dicho");
+  rechercheDict(tab);
+  console.timeEnd("dicho");
 };
+
+// En exécutant : comparerTemps(1000000);
+/* On obtient lineaire : 3.552ms et dicho: 0.043ms
+L'algorithme lineaire est beaucoup plus long que l'algo dichotomique*/
 
 /**
  * [FACULTATIF] Refaire les exo 1 et 3 avec les fonctions natives
  * .indexOf() et .sort(). Comparer les deux versions en commentaire.
  */
 export const rechercheNative = (tableau, valeur) => {
-  /* à compléter */
+  return tableau.indexOf(valeur);
 };
 // [FACULTATIF]
 /**
